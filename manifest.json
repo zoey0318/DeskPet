@@ -1,0 +1,11 @@
+{
+    "display_name": "Desk Pet 桌寵",
+    "loading_order": 50,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "you",
+    "version": "0.1.0",
+    "homePage": ""
+}
